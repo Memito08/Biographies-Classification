@@ -1,0 +1,21 @@
+# Private data and generated outputs
+data/*
+!data/
+!data/predicted_career_labels_first20.csv
+models/
+reports/
+
+# Local diagnostic tooling
+threshold_diagnostics.py
+
+# Python environment and caches
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
